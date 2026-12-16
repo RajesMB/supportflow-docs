@@ -25,6 +25,7 @@ Create a ticket to track a customer request from submission to resolution.
     | High | A customer cannot complete an essential task. |
 
 5. Select **Create ticket**.
+6. Check the ticket details before selecting **Create ticket**.
 
 **Expected result:** The ticket opens with a unique ID and status **Open**. Priority defaults to **Normal** if you do not select a value.
 
