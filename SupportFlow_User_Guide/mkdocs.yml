@@ -1,0 +1,23 @@
+site_name: SupportFlow Documentation
+site_description: Independent documentation portfolio project by Rajesh M. B.
+site_author: Rajesh M. B.
+use_directory_urls: false
+theme:
+  name: mkdocs
+  color_mode: light
+nav:
+  - Overview: index.md
+  - User guide:
+      - Set up a workspace: getting-started.md
+      - Create and assign tickets: tickets.md
+      - Track and resolve tickets: resolve-tickets.md
+      - Roles and permissions: roles.md
+  - API reference: api-reference.md
+  - Troubleshooting: troubleshooting.md
+  - About: about.md
+  - Docs-as-code workflow: contributing.md
+markdown_extensions:
+  - admonition
+  - tables
+  - fenced_code
+strict: true

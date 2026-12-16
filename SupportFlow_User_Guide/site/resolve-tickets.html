@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="Rajesh M. B.">
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>Track and resolve tickets - SupportFlow Documentation</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">SupportFlow Documentation</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link">Overview</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">User guide</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="getting-started.html" class="dropdown-item">Set up a workspace</a>
+</li>
+                                    
+<li>
+    <a href="tickets.html" class="dropdown-item">Create and assign tickets</a>
+</li>
+                                    
+<li>
+    <a href="resolve-tickets.html" class="dropdown-item active" aria-current="page">Track and resolve tickets</a>
+</li>
+                                    
+<li>
+    <a href="roles.html" class="dropdown-item">Roles and permissions</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="api-reference.html" class="nav-link">API reference</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="troubleshooting.html" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="about.html" class="nav-link">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="contributing.html" class="nav-link">Docs-as-code workflow</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="tickets.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="roles.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#track-and-resolve-tickets" class="nav-link">Track and resolve tickets</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#before-you-begin" class="nav-link">Before you begin</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#find-a-ticket" class="nav-link">Find a ticket</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#understand-ticket-statuses" class="nav-link">Understand ticket statuses</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#record-progress" class="nav-link">Record progress</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#resolve-a-ticket" class="nav-link">Resolve a ticket</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#reopen-an-issue" class="nav-link">Reopen an issue</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="track-and-resolve-tickets">Track and resolve tickets</h1>
+<p>Use ticket status and comments to record progress and preserve the resolution history.</p>
+<h2 id="before-you-begin">Before you begin</h2>
+<p>You must be an administrator or agent in the ticket's workspace. <a href="tickets.html">Create and assign a ticket</a> if you do not already have one.</p>
+<h2 id="find-a-ticket">Find a ticket</h2>
+<ol>
+<li>Select <strong>Tickets</strong>.</li>
+<li>Enter the ticket ID or a word from its subject in <strong>Search</strong>.</li>
+<li>Select the matching ticket.</li>
+</ol>
+<p><strong>Verify:</strong> The ticket ID and subject match the issue you intend to update.</p>
+<h2 id="understand-ticket-statuses">Understand ticket statuses</h2>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open</td>
+<td>The issue is awaiting investigation.</td>
+<td>A new ticket or a reopened issue.</td>
+</tr>
+<tr>
+<td>In progress</td>
+<td>An agent is working on the issue.</td>
+<td>Investigation has started.</td>
+</tr>
+<tr>
+<td>Resolved</td>
+<td>A solution or answer has been recorded.</td>
+<td>The issue has been addressed.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="record-progress">Record progress</h2>
+<ol>
+<li>Open the ticket and change <strong>Status</strong> to <strong>In progress</strong>.</li>
+<li>Select <strong>Save</strong>.</li>
+<li>In <strong>Comments</strong>, enter the investigation summary and next action.</li>
+<li>Select <strong>Add comment</strong>.</li>
+</ol>
+<p><strong>Expected result:</strong> The status changes and the comment appears with its author and timestamp. In this sample contract, ticket comments are internal to workspace members and do not send customer email.</p>
+<h2 id="resolve-a-ticket">Resolve a ticket</h2>
+<ol>
+<li>Confirm that the proposed solution addresses the reported issue.</li>
+<li>Add a comment explaining the cause, action taken, and result.</li>
+<li>Change <strong>Status</strong> to <strong>Resolved</strong> and select <strong>Save</strong>.</li>
+</ol>
+<p><strong>Verify:</strong> The ticket displays <strong>Resolved</strong>, and its comments explain the resolution.</p>
+<h2 id="reopen-an-issue">Reopen an issue</h2>
+<p>If the same issue returns, change the ticket's status to <strong>Open</strong>, add a comment explaining why it was reopened, and select <strong>Save</strong>. This sample allows administrators and agents to reopen resolved tickets.</p>
+<p>For missing changes or access problems, see <a href="troubleshooting.html">Troubleshooting</a>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
