@@ -23,3 +23,11 @@ See [About this project](about.md) for scope and limitations.
 4. Check [roles and permissions](roles.md) when an action is unavailable.
 
 To maintain the source, follow the [docs-as-code workflow](contributing.md).
+
+```json
+{"name": "Sample"}
+```
+
+> **Warning:** Keep API tokens private.
+
+Use the `name` parameter.
