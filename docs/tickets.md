@@ -14,7 +14,7 @@ Create a ticket to track a customer request from submission to resolution.
 ## Create a ticket
 
 1. Select **Tickets → New ticket**.
-2. Enter a **Subject** that summarizes the customer issue.
+2. Enter a short, specific Subject, such as Password-reset email not received.
 3. In **Description**, explain what happened, what was expected, and any relevant error message.
 4. Select **Priority**:
 
